@@ -4,7 +4,6 @@
 [![NPM](https://img.shields.io/npm/v/@barchart/marketdata-api-js)](https://www.npmjs.com/package/@barchart/marketdata-api-js)
 
 ## Overview 🚀
-
 [Barchart](https://www.barchart.com) offers streaming market data for a wide range of asset classes which trade on exchanges around the world. Review our [market data catalog](https://www.barchart.com/solutions/data/market) for details.
 
 **This SDK enables your applications to consume real-time market data**, as follows :
