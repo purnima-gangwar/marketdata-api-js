@@ -13,12 +13,11 @@
 * Your application requests market data for one or more symbols, then
 * Your application receives a market data stream for subscribed symbols.
 
-## Openfeed
+## Openfeed :
 
 This library receives market data using a proprietary protocol called DDF. For new development, Barchart has switched to an open-source protocol called [Openfeed](https://docs.barchart.com/openfeed/#/) to transfer market data. Consequently, this library will be marked as deprecated in the near future. You can access new SDK libraries for Openfeed [here](https://www.barchart.com/solutions/services/stream).
 
-## Documentation
-
+## Documentation :
 Complete documentation for this SDK can be accessed here:
 
 * [https://barchart.github.io/marketdata-api-js/#/](https://barchart.github.io/marketdata-api-js/#/)
@@ -27,11 +26,11 @@ Complete documentation for this SDK can be accessed here:
 
 Working demos are available for web browser and Node.js environments. Please refer to the [documentation](https://barchart.github.io/marketdata-api-js/#/content/quick_start?id=demos).
 
-## Package Managers
-
+## Package Managers :
 This library has been published to NPM as [@barchart/marketdata-api-js](https://www.npmjs.com/package/@barchart/marketdata-api-js). Install as follows:
 
  ```sh
  npm install @barchart/marketdata-api-js -S
 ```
-## Thank you! 
+## Thank you!
+
